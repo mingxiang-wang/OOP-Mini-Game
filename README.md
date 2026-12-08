@@ -1,16 +1,5 @@
-# 一.組別:
-### 三
 
-# 二.系級班級:
-### 資工一A
-
-# 三.成員資訊:
-### 王銘詳
-
-# 四.小專題題目:
-### 暗棋小遊戲
-
-# 五.程式介紹:
+# 一.程式介紹:
 
 ## 分成六個獨立的原始碼檔案，分別為piece.h、Constants.h、Board.h、piece.cpp、Board.cpp、main.cpp
 
@@ -27,7 +16,7 @@
 ### main.cpp :　負責與玩家互動。
 
 
-# 六.程式如何安裝執行(圖文講解):
+# 二.程式如何安裝執行(圖文講解):
 <img width="960" height="528" alt="image" src="https://github.com/user-attachments/assets/85737f6b-cf2e-4cdd-930c-270c098f4efa" />
 
 ### 輸入f (意旨flip)<br>
@@ -40,12 +29,5 @@
 
 
 
-# 七.程式畫面截圖:
+# 三.程式畫面截圖:
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/23273ac9-b993-4a2e-9ea5-a662701b7c32" />
-
-
-# 八.分工資訊:
-### 王銘詳:程式碼編寫，介紹程式碼邏輯與架構
-
-
-
