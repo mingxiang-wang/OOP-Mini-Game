@@ -10,9 +10,7 @@
 # 四.小專題題目:
 ### 暗棋小遊戲
 
-# 五.程式介紹(含 UML 圖、操作說明):
-
-<img width="2816" height="1536" alt="Gemini_Generated_Image_ocrmy7ocrmy7ocrm" src="https://github.com/user-attachments/assets/08f799ce-474b-4303-a73a-cfc31e44d9c7" />
+# 五.程式介紹:
 
 ## 分成六個獨立的原始碼檔案，分別為piece.h、Constants.h、Board.h、piece.cpp、Board.cpp、main.cpp
 
@@ -23,6 +21,8 @@
 ### Piece.cpp	: 棋子行為實作	負責處理棋子的具體細節。
 
 ### Board.h	: 棋盤管理員宣告	宣告 Board 類別。
+
+###Board.cpp : 負責隨機發牌、玩家移動與吃子規則驗證。
 
 ### main.cpp :　負責與玩家互動。
 
